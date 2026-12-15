@@ -1,1 +1,45 @@
-<!doctype html><meta charset="utf-8"><title>Dodo Tech Hub</title><p><a href="/magpie/">Magpie</a></p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dodo Tech Hub</title>
+<meta name="claude:search" content="Home page of Dodo Tech Hub, a small software studio. A centred dodo logo and title on a dark page sits above a short divider line and one row of active projects, each shown as its app icon with its name: Android Scheduler, Magpie and Bazzite Scheduler. It reads like a simple portfolio or project index.">
+<link rel="icon" href="https://raw.githubusercontent.com/Dodo-Tech-Hub/.github/main/assets/dodo-tech-hub-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#111110;--tile:#1a1a1a;--ink:#f5f3ec;--mute:#a8a59c;--line:#2c2b28;--accent:#00a862}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;display:grid;grid-template-rows:1fr auto;text-align:center}
+main{display:grid;place-content:center;gap:clamp(40px,8vh,80px);padding:48px max(5vw,16px)}
+h1{font:500 clamp(36px,7vw,52px)/1.05 "Space Grotesk",Inter,sans-serif;margin:0}
+hr{width:64px;margin:0 auto 32px;border:0;border-top:2px solid var(--line)}
+ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(20px,5vw,56px)}
+a{color:inherit;text-decoration:none;display:grid;justify-items:center;gap:14px;padding:12px;border-radius:24px;width:150px}
+a:hover img,a:focus-visible img{transform:translateY(-4px);border-color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+img{width:112px;height:112px;border-radius:26px;border:1px solid var(--line);background:var(--tile);transition:transform .2s,border-color .2s}
+.logo{width:auto;height:clamp(80px,12vh,104px);border:0;border-radius:0;background:none;margin:0 auto 20px;display:block}
+span{font-weight:500;font-size:17px}
+footer{padding:20px 16px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:reduce){img{transition:none}a:hover img{transform:none}}
+</style>
+</head>
+<body>
+<main>
+  <header><img class="logo" src="https://raw.githubusercontent.com/Dodo-Tech-Hub/.github/main/assets/dodo-tech-hub-logo.png" alt="Dodo Tech Hub logo"><h1>Dodo Tech Hub</h1></header>
+  <section>
+    <hr>
+    <ul>
+      <li><a href="https://github.com/dodo-tech-hub/android-scheduler"><img src="https://raw.githubusercontent.com/Dodo-Tech-Hub/android-scheduler/main/docs/icon.svg" alt=""><span>Android Scheduler</span></a></li>
+      <li><a href="/magpie/"><img src="https://raw.githubusercontent.com/Dodo-Tech-Hub/magpie/main/assets/icon.png" alt=""><span>Magpie</span></a></li>
+      <li><a href="https://github.com/dodo-tech-hub/bazzite-scheduler"><img src="https://raw.githubusercontent.com/Dodo-Tech-Hub/bazzite-scheduler/main/data/icons/hicolor/512x512/apps/io.github.dodotechhub.bazzitescheduler.png" alt=""><span>Bazzite Scheduler</span></a></li>
+    </ul>
+  </section>
+</main>
+<footer>dodotechhub.dev</footer>
+</body>
+</html>
